@@ -36,5 +36,5 @@ $ http://localhost:3000/api/v1/black_lists/1/add?image_url=http://funkisya.com/w
 ## CapturedImage
 | Path | Description | Parameter |
 | :--: | :---: | :--: |
-| POST /captured_images | Create captured image キャプチャの作成 | image　|
+| POST /captured_images | Create captured image キャプチャの作成 | content　|
 | GET /captured_images/:id/check | Check the person accoding to blacklist | black_list_id(int) | 
