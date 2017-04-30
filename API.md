@@ -71,3 +71,59 @@ $ http://localhost:3000/api/v1/captured_images/2/check?black_list_id=1
   }
 }
 ```
+
+
+## WordRecord
+| Path | Description | Parameter |
+| :--: | :---: | :--: |
+| GET  /api/v1/word_records | Get words and count 単語集の一覧、頻出回数の取得| - 　|
+| POST /api/v1/word_records | Create words ボイステキストから単語集の作成 | text | 
+
+### GET  /api/v1/word_records
+```console
+$ http://localhost:3000/api/v1/word_records
+```
+
+```json
+{
+  "word_list": [
+    {
+      "word": "本日",
+      "count": 3
+    },
+    {
+      "word": "銀行",
+      "count": 2
+    },
+    {
+      "word": "口座",
+      "count": 2
+    },
+    {
+      "word": "開設",
+      "count": 2
+    },
+    {
+      "word": "件",
+      "count": 2
+    },
+    {
+      "word": "お願い",
+      "count": 2
+    },
+    {
+      "word": "連絡",
+      "count": 2
+    },
+    {
+      "word": "三浦",
+      "count": 1
+    }
+  ]
+}
+```
+
+### POST /api/v1/word_records
+```console
+$ http://localhost:3000/api/v1/word_records?text=本日は三浦ともうします
+```
