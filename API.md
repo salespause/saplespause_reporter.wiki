@@ -64,7 +64,7 @@ $ http://localhost:3000/api/v1/captured_images/2/check?black_list_id=1
 {
   "result": {
     "id": 2,
-    "is_valid": true,
+    "is_sales": true,
     "image_url": "https://s3-ap-northeast-1.amazonaws.com/dev.notification-repoter/uploads/captured_image/content/2/akiko4.jpg",
     "face_id": "f3614691-9d0b-44d0-97ec-465e735e6cc4",
     "value": 0.66920954
